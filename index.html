@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Beauty Parlour | Luxury Beauty & Bridal</title>
+  <meta name="description" content="Glow Beauty Parlour — haircut, facial, bridal makeup, mehandi and nail art. Book your appointment online." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="gold-shimmer" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#home">
+        <span class="logo-mark">✦</span>
+        <span>
+          <span class="logo-name">Glow</span>
+          <span class="logo-sub">Beauty Parlour</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#booking">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-media">
+        <img
+          src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=1800&q=80"
+          alt="Luxury beauty makeup close-up"
+        />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Where elegance meets glow</p>
+        <h1>Luxury beauty,<br />crafted just for you</h1>
+        <p class="hero-lead">
+          Hair, skin, bridal glam, mehandi and nails — an intimate parlour experience
+          in blush pink and gold.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#booking">Reserve a chair</a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our menu</p>
+          <h2>Signature services</h2>
+          <p>Thoughtfully priced rituals designed to make you feel luminous.</p>
+        </div>
+        <div class="service-grid" id="serviceGrid"></div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Lookbook</p>
+          <h2>Gallery of glow</h2>
+          <p>A glimpse of the artistry waiting for you.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" alt="Makeup artist applying lipstick" />
+            <figcaption>Soft glam makeup</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=80" alt="Hair salon styling" />
+            <figcaption>Silk hair styling</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&fit=crop&w=900&q=80" alt="Henna mehandi on hands" />
+            <figcaption>Bridal mehandi</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=900&q=80" alt="Gold nail art" />
+            <figcaption>Gold nail art</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1570172610964-247f80600ace?auto=format&fit=crop&w=900&q=80" alt="Facial spa treatment" />
+            <figcaption>Radiance facial</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1457972729786-08190cb1c0c0?auto=format&fit=crop&w=900&q=80" alt="Bridal portrait" />
+            <figcaption>Bridal elegance</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking" id="booking">
+      <div class="container booking-layout">
+        <div class="booking-copy">
+          <p class="eyebrow">Appointments</p>
+          <h2>Book your glow</h2>
+          <p>
+            Share a few details and we will confirm your slot. Prefer chat?
+            Message us on WhatsApp — we reply with a smile.
+          </p>
+          <ul class="booking-perks">
+            <li>Open 10:00 AM – 8:00 PM</li>
+            <li>Bridal trials by appointment</li>
+            <li>Complimentary consultation</li>
+          </ul>
+        </div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <label>
+            Full name
+            <input type="text" name="name" id="name" autocomplete="name" required placeholder="Your name" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" name="phone" id="phone" autocomplete="tel" required placeholder="10-digit mobile" />
+          </label>
+          <label>
+            Service
+            <select name="service" id="service" required>
+              <option value="">Choose a service</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              Date
+              <input type="date" name="date" id="date" required />
+            </label>
+            <label>
+              Time
+              <select name="time" id="time" required>
+                <option value="">Select time</option>
+              </select>
+            </label>
+          </div>
+          <p class="form-error" id="formError" hidden></p>
+          <button class="btn btn-gold btn-full" type="submit">Confirm booking</button>
+          <p class="form-note">You will also get a WhatsApp-ready message to send us instantly.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-card">
+        <div>
+          <p class="eyebrow">Visit &amp; say hello</p>
+          <h2>Glow Beauty Parlour</h2>
+          <address>
+            12, Rosewood Lane<br />
+            Banjara Hills, Hyderabad
+          </address>
+          <p class="contact-meta">
+            <a href="tel:+919949700424">+91 99497 00424</a><br />
+            <a href="mailto:hello@glowbeautyparlour.com">hello@glowbeautyparlour.com</a>
+          </p>
+          <p class="hours">Tue – Sun · 10:00 AM – 8:00 PM<br />Monday closed</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-whatsapp" id="whatsappBtn" target="_blank" rel="noopener noreferrer">
+            Chat on WhatsApp
+          </a>
+          <a class="btn btn-ghost-dark" href="#booking">Book on the website</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Glow Beauty Parlour. All rights reserved.</p>
+      <p class="footer-script">Shine a little brighter.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImg" alt="" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
